@@ -1,0 +1,27 @@
+[2026-07-02 23:08:47.138] [info] Using configuration file /home/alxk/.config/waybar/config
+[2026-07-02 23:08:47.139] [info] Including resource file: $HOME/.config/waybar/Modules
+[2026-07-02 23:08:47.140] [info] Including resource file: $HOME/.config/waybar/ModulesWorkspaces
+[2026-07-02 23:08:47.141] [info] Including resource file: $HOME/.config/waybar/ModulesCustom
+[2026-07-02 23:08:47.142] [info] Including resource file: $HOME/.config/waybar/ModulesGroups
+[2026-07-02 23:08:47.142] [info] Including resource file: $HOME/.config/waybar/UserModules
+[2026-07-02 23:08:47.155] [info] Discovered appearance 'dark'
+[2026-07-02 23:08:47.191] [info] Using CSS file /home/alxk/.config/waybar/style.css
+[2026-07-02 23:08:47.225] [warning] Failed to open bar ipc connection: Socket path is empty
+[2026-07-02 23:08:47.234] [info] Hyprland IPC starting
+[2026-07-02 23:08:47.246] [info] Loading persistent workspaces from Waybar config
+[2026-07-02 23:08:47.247] [info] Loading persistent workspaces from Hyprland workspace rules
+[2026-07-02 23:08:47.248] [info] Registering for Hyprland's 'windowtitlev2' events because a user-defined window rewrite rule uses the 'title' field.
+time=2026-07-02T23:08:47.292+03:00 level=INFO msg="starting waybar-weather service" version=0.3.0 commit=main-via-aur date=2026-05-13T14:06:30Z process_id=2103374
+[2026-07-02 23:08:47.467] [info] Found device AT Translated Set 2 keyboard at '/dev/input/event2'
+
+** (waybar:2102518): WARNING **: 23:08:47.627: Status Notifier Item with bus name ':1.16' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+Full
+[2026-07-02 23:08:47.812] [info] Bar configured (width: 1904, height: 30) for output: eDP-1
+
+** (waybar:2102518): WARNING **: 23:08:49.001: Status Notifier Item with bus name ':1.16' and object path '/org/ayatana/NotificationItem/nm_applet' is already registered
+sh: line 1: activate: command not found
+Setting parameters for resolution >= 1080p and < 2k
+Gdk-Message: 04:14:44.422: Error reading events from display: Broken pipe
+sed: couldn't flush stdout: Broken pipe
+Audio thread exited unexpectedly. input/pulse.c: pa_simple_read() failed: Connection terminated
+

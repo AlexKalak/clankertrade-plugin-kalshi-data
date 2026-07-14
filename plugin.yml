@@ -1,0 +1,15 @@
+name: kalshi-data-plugin
+version: 0.1.0
+description: Collects, stores, and exposes Kalshi market/order book data.
+infrastructure:
+  postgres:
+    required: true
+    ownership: plugin-owned database
+exposedApis:
+  grpc:
+    primary: true
+    service: kalshidata.v1.KalshiDataService
+  http:
+    primary: false
+    description: Read-only endpoints mirroring useful gRPC calls, plus POST /listening-markets to register markets for auto-subscription
+dependencies: []
